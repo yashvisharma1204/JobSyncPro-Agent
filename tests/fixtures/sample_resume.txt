@@ -1,0 +1,26 @@
+ALEX MORGAN
+Junior Software Developer
+
+SKILLS
+Python, Flask, SQL, PostgreSQL, Docker, REST APIs, Git
+
+PROJECTS
+
+Job Tracker API
+- Built a REST API using Python and Flask.
+- Implemented user registration and login endpoints.
+- Used PostgreSQL to store user and job application data.
+- Added basic input validation.
+
+Inventory Dashboard
+- Created a dashboard using Python.
+- Docker listed in project setup notes, but no details of containerization work.
+
+EXPERIENCE
+Software Development Intern
+- Assisted with backend bug fixes.
+- Collaborated with frontend developers.
+- Wrote basic unit tests using unittest.
+
+EDUCATION
+B.Tech Computer Science

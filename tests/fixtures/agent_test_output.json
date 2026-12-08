@@ -1,0 +1,230 @@
+{
+  "role_title": "Junior Backend Engineer",
+  "overall_assessment": {
+    "label": "moderate_alignment",
+    "rationale": "The resume gives direct project evidence for Python backend development, REST API implementation, PostgreSQL, and authentication endpoints, along with unittest use and frontend collaboration. Authorization is not demonstrated, while Docker is only mentioned and cloud deployment is not evidenced. Backend maintenance and maintainability are only partly supported by brief internship and project details, leaving important scope questions."
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "criterion": "Develop backend functionality using Python.",
+      "category": "skill",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Built a REST API using Python and Flask.",
+          "relevance": "Directly describes building backend API functionality using Python; the resume gives a concrete project example."
+        }
+      ],
+      "notes": "The project supports practical use, though its scale and duration are not stated."
+    },
+    {
+      "id": "C2",
+      "criterion": "Design and implement REST APIs.",
+      "category": "skill",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Built a REST API using Python and Flask.",
+          "relevance": "Direct evidence of implementing a REST API."
+        },
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Implemented user registration and login endpoints.",
+          "relevance": "Provides concrete examples of API endpoints implemented."
+        }
+      ],
+      "notes": "The resume does not describe API versioning, error handling, or design decisions."
+    },
+    {
+      "id": "C3",
+      "criterion": "Use SQL databases, preferably PostgreSQL.",
+      "category": "skill",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Used PostgreSQL to store user and job application data.",
+          "relevance": "Directly demonstrates PostgreSQL use for project data storage."
+        }
+      ],
+      "notes": "Database design, query complexity, and operational scope are not described."
+    },
+    {
+      "id": "C4",
+      "criterion": "Understand authentication and authorization.",
+      "category": "skill",
+      "priority": "required",
+      "evidence_status": "partial",
+      "evidence": [
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Implemented user registration and login endpoints.",
+          "relevance": "Registration and login indicate work related to authentication, but the resume does not explain the mechanisms or demonstrate authorization controls."
+        }
+      ],
+      "notes": "Evidence supports authentication-related endpoints only; authorization is not demonstrated in the resume. This is missing document evidence, not proof of inability."
+    },
+    {
+      "id": "C5",
+      "criterion": "Experience with Docker.",
+      "category": "skill",
+      "priority": "preferred",
+      "evidence_status": "keyword_only",
+      "evidence": [
+        {
+          "source": "Skills and Projects — Inventory Dashboard",
+          "excerpt": "Docker",
+          "relevance": "Docker appears in the skills list and the project setup notes, but no concrete containerization task or outcome is described."
+        }
+      ],
+      "notes": "The resume explicitly says there are no details of containerization work."
+    },
+    {
+      "id": "C6",
+      "criterion": "Cloud deployment experience.",
+      "category": "experience",
+      "priority": "preferred",
+      "evidence_status": "not_found",
+      "evidence": [],
+      "notes": "Cloud deployment is not evidenced in this resume. This does not establish whether the candidate has that experience."
+    },
+    {
+      "id": "C7",
+      "criterion": "Automated testing using pytest or unittest.",
+      "category": "skill",
+      "priority": "preferred",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Experience — Software Development Intern",
+          "excerpt": "Wrote basic unit tests using unittest.",
+          "relevance": "Directly demonstrates use of unittest to write automated unit tests."
+        }
+      ],
+      "notes": "The resume characterizes the tests as basic and does not describe their coverage or execution in a CI process."
+    },
+    {
+      "id": "C8",
+      "criterion": "Build and maintain backend services.",
+      "category": "responsibility",
+      "priority": "required",
+      "evidence_status": "partial",
+      "evidence": [
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Built a REST API using Python and Flask.",
+          "relevance": "Demonstrates building a backend service, but ongoing service maintenance is not described."
+        },
+        {
+          "source": "Experience — Software Development Intern",
+          "excerpt": "Assisted with backend bug fixes.",
+          "relevance": "Relevant backend maintenance activity, though the resume does not specify ownership, system scope, or duration."
+        }
+      ],
+      "notes": "Building is evidenced; maintenance evidence is limited to assisting with bug fixes."
+    },
+    {
+      "id": "C9",
+      "criterion": "Write maintainable and tested code.",
+      "category": "responsibility",
+      "priority": "required",
+      "evidence_status": "partial",
+      "evidence": [
+        {
+          "source": "Experience — Software Development Intern",
+          "excerpt": "Wrote basic unit tests using unittest.",
+          "relevance": "Supports the tested-code aspect through unit tests, but maintainability practices and code quality outcomes are not described."
+        },
+        {
+          "source": "Projects — Job Tracker API",
+          "excerpt": "Added basic input validation.",
+          "relevance": "Input validation is a concrete implementation detail relevant to robustness, but does not by itself establish maintainable code practices."
+        }
+      ],
+      "notes": "Testing is evidenced at a basic level; maintainability practices, review, and broader test coverage are not explained."
+    },
+    {
+      "id": "C10",
+      "criterion": "Collaborate with frontend developers.",
+      "category": "responsibility",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Experience — Software Development Intern",
+          "excerpt": "Collaborated with frontend developers.",
+          "relevance": "Directly matches the stated collaboration responsibility."
+        }
+      ],
+      "notes": "The resume does not give further detail about the collaboration or shared work."
+    }
+  ],
+  "dimension_assessments": [
+    {
+      "dimension": "Technical and domain alignment",
+      "assessment": "Good alignment on core backend technologies, with an authentication and authorization evidence gap.",
+      "rationale": "Python, Flask, REST API implementation, and PostgreSQL are supported by a project example. Registration and login endpoints support authentication-related experience, but no authorization work is described. Docker is only a keyword-level mention and cloud deployment is not evidenced."
+    },
+    {
+      "dimension": "Relevant experience and responsibility scope",
+      "assessment": "Relevant experience is present, but ownership and scope are limited in the resume.",
+      "rationale": "The candidate built a backend API and, as an intern, assisted with backend bug fixes. The resume does not describe service scale, independent ownership, or ongoing maintenance responsibility."
+    },
+    {
+      "dimension": "Project relevance and individual contribution",
+      "assessment": "The Job Tracker API is directly relevant and the stated contribution is reasonably clear.",
+      "rationale": "The resume says the candidate built the API, implemented registration and login endpoints, used PostgreSQL for data storage, and added input validation. The Inventory Dashboard has less detail, and the resume specifically gives no details of Docker containerization work."
+    },
+    {
+      "dimension": "Coverage of required and preferred criteria",
+      "assessment": "Several required criteria are directly supported; some are only partly supported, and preferred criteria are mixed.",
+      "rationale": "Python, REST API implementation, PostgreSQL, and frontend collaboration have direct evidence. Authentication and authorization, backend maintenance, and maintainable code have partial evidence. unittest is demonstrated; Docker is keyword-only; cloud deployment is not evidenced."
+    },
+    {
+      "dimension": "Relevant education and certifications",
+      "assessment": "Relevant education is listed; certifications are not mentioned.",
+      "rationale": "The resume lists a B.Tech in Computer Science, which is relevant foundational education. The job description does not require a certification, and none is listed."
+    },
+    {
+      "dimension": "Resume clarity and presentation",
+      "assessment": "The resume is concise and readable, with concrete project statements but limited scope and outcome detail.",
+      "rationale": "Project actions and internship tasks are easy to locate. The resume labels some items as basic and explicitly flags missing Docker details, but it gives no dates, measurable outcomes, or additional detail on testing and service maintenance."
+    }
+  ],
+  "strengths": [
+    "The Job Tracker API provides direct evidence of Python and Flask backend development, REST API implementation, and PostgreSQL data storage.",
+    "Registration and login endpoints are concrete authentication-related implementation evidence.",
+    "The internship includes writing basic unit tests with unittest and collaborating with frontend developers.",
+    "The resume identifies input validation as part of the API project."
+  ],
+  "gaps": [
+    "Authorization controls are not evidenced in the resume; the listed login endpoints support authentication-related work but do not establish authorization experience.",
+    "Cloud deployment experience is not evidenced in the supplied document.",
+    "Docker appears as a skill and in project setup notes, but no containerization work is described.",
+    "Ongoing backend service maintenance, maintainability practices, testing scope, and project scale are not described in enough detail to assess confidently."
+  ],
+  "resume_improvements": [
+    "If accurate, describe the authentication approach used for the registration and login endpoints and whether access-control or authorization rules were implemented.",
+    "If Docker was used in practice, describe the containerization work and how it supported project setup or deployment.",
+    "If applicable, name any cloud platform and deployment tasks performed; otherwise, do not imply cloud deployment experience.",
+    "Add verifiable detail about unit test scope, backend bug-fix responsibilities, and any maintainability practices, such as code review or clear module boundaries.",
+    "Where facts are available, add project dates, scope, and concrete outcomes without estimating unsupported metrics."
+  ],
+  "clarifying_questions": [
+    "Did the Job Tracker API implement authorization or role/access checks in addition to registration and login?",
+    "Was Docker used to build or run containers for the Inventory Dashboard, or was it only listed in setup notes?",
+    "Has the candidate deployed a backend project to a cloud platform? If so, what platform and tasks were involved?",
+    "What was the scope of the intern's backend bug fixes and unit tests?"
+  ],
+  "limitations": [
+    "The requested tests/fixtures/agent_test_prompt.md file is missing, so its contents could not be considered.",
+    "The evaluation relies only on the supplied resume and job description; claims are not independently verified.",
+    "The resume contains limited dates, project scope, testing detail, and outcome information, which constrains assessment of depth and duration."
+  ]
+}
