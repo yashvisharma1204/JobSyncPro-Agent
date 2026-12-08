@@ -1,0 +1,83 @@
+{
+  "role_title": "Junior Backend Engineer",
+  "overall_assessment": {
+    "label": "moderate_alignment",
+    "rationale": "The resume provides direct evidence of Python development and API-related project work. The supplied document does not clearly establish production-scale ownership or the requested cloud deployment experience, so several important aspects remain only partially supported."
+  },
+  "criteria": [
+    {
+      "id": "REQ-001",
+      "criterion": "Build backend services using Python",
+      "category": "technical_skill",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Projects",
+          "excerpt": "Built a Python Flask application",
+          "relevance": "Directly demonstrates use of Python to build a backend application."
+        }
+      ],
+      "notes": "The excerpt demonstrates implementation, but the resume does not specify traffic, deployment scale, or operational ownership."
+    },
+    {
+      "id": "REQ-002",
+      "criterion": "Deploy services to a cloud platform",
+      "category": "deployment",
+      "priority": "preferred",
+      "evidence_status": "not_found",
+      "evidence": [],
+      "notes": "No cloud deployment evidence appears in the supplied resume. This does not establish that the candidate lacks this experience."
+    }
+  ],
+  "dimension_assessments": [
+    {
+      "dimension": "Technical and domain alignment",
+      "assessment": "Relevant foundation demonstrated",
+      "rationale": "The resume includes a concrete Python backend project, but evidence for the full requested technology set is limited."
+    },
+    {
+      "dimension": "Relevant experience and responsibility scope",
+      "assessment": "Partially demonstrated",
+      "rationale": "Project implementation is described, while production ownership and scale are not established."
+    },
+    {
+      "dimension": "Project relevance and individual contribution",
+      "assessment": "Relevant project evidence",
+      "rationale": "The Flask project is relevant to backend work; the candidate's specific contributions should be described in more detail."
+    },
+    {
+      "dimension": "Coverage of required and preferred criteria",
+      "assessment": "Some criteria supported",
+      "rationale": "The Python requirement has direct evidence; cloud deployment is not evidenced."
+    },
+    {
+      "dimension": "Relevant education and certifications",
+      "assessment": "Insufficient detail",
+      "rationale": "The sample resume excerpt does not provide education or certification information for assessment."
+    },
+    {
+      "dimension": "Resume clarity and presentation",
+      "assessment": "Generally understandable",
+      "rationale": "The project statement is readable but would be more informative with scope, implementation details, and verified outcomes."
+    }
+  ],
+  "strengths": [
+    "A backend project demonstrates practical use of Python and Flask."
+  ],
+  "gaps": [
+    "Cloud deployment experience is not evidenced in the supplied resume.",
+    "Production scale and operational responsibility are not described."
+  ],
+  "resume_improvements": [
+    "If accurate, describe the API endpoints, data layer, and backend responsibilities handled in the Flask project.",
+    "If the project was deployed, name the platform and explain what you configured."
+  ],
+  "clarifying_questions": [
+    "Was the Flask application deployed to a cloud platform, or was it run locally?"
+  ],
+  "limitations": [
+    "This example is illustrative and is not an assessment of a real candidate.",
+    "The report relies only on the resume and job-description information supplied to the evaluator."
+  ]
+}
