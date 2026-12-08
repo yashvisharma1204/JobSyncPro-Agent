@@ -1,14 +1,10 @@
 # JobSyncPro-Agent
 
-\<p align="center">
-&#x20; \<img src="[https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2phaXk3cnZtaXhqeGpsamZrMHgwdmVkaDF2NG5jcnUwMDl3NnJkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/m25IBu3naOxZJWTP4a/giphy.gif](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2phaXk3cnZtaXhqeGpsamZrMHgwdmVkaDF2NG5jcnUwMDl3NnJkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/m25IBu3naOxZJWTP4a/giphy.gif)" width="360" alt="Giving AI agents power"/>
-\</p>
+![Giving AI agents power](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2phaXk3cnZtaXhqeGpsamZrMHgwdmVkaDF2NG5jcnUwMDl3NnJkayZlcD12MV9pbnRlcm5hbG5fZ2lmX2J5X2lkJmN0PWc/m25IBu3naOxZJWTP4a/giphy.gif)
 
-\<p align="center">   \<strong>Give an agent a skill. Give it a resume. Let it reason.\</strong> \</p>
+**Give an agent a skill. Give it a resume. Let it reason.**
 
-\<p align="center">   Evidence-driven resume evaluation, powered by reusable agent skills. \</p>
-
----
+Evidence-driven resume evaluation, powered by reusable agent skills.
 
 ## What is this?
 
@@ -196,6 +192,4 @@ Python · JSON Schema · AI Agent Skills
 
 ---
 
-\<p align="center">   \<strong>Less keyword matching. More evidence. Better reasoning.\</strong> \</p>
-
-\<p align="center">   Made with curiosity and a little agent-powered chaos. \</p>
+Less keyword matching. More evidence. Better reasoning. Made with curiosity and a little agent-powered chaos.
