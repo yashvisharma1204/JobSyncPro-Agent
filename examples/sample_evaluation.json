@@ -1,0 +1,62 @@
+
+{
+  "role_title": "Backend Software Engineer",
+  "overall_assessment": {
+    "label": "moderate_alignment",
+    "rationale": "Illustrative only: direct evidence of API development is present, but distributed-systems experience is not visible."
+  },
+  "criteria": [
+    {
+      "id": "R1",
+      "criterion": "Build REST APIs",
+      "category": "responsibility",
+      "priority": "required",
+      "evidence_status": "strong",
+      "evidence": [
+        {
+          "source": "Projects",
+          "excerpt": "Built REST endpoints using Spring Boot.",
+          "relevance": "Direct evidence of API implementation."
+        }
+      ],
+      "notes": "Clarify testing, deployment, scale, and individual contribution."
+    },
+    {
+      "id": "R2",
+      "criterion": "Distributed systems experience",
+      "category": "experience",
+      "priority": "preferred",
+      "evidence_status": "not_found",
+      "evidence": [],
+      "notes": "Not evidenced in the supplied sample; this does not prove the candidate lacks the skill."
+    }
+  ],
+  "dimension_assessments": [
+    {
+      "dimension": "Technical alignment",
+      "assessment": "Relevant backend technologies are demonstrated.",
+      "rationale": "The example mentions Spring Boot API work."
+    },
+    {
+      "dimension": "Experience",
+      "assessment": "Some relevant implementation experience is visible.",
+      "rationale": "Production scope is not described."
+    }
+  ],
+  "strengths": [
+    "Direct evidence of REST API development."
+  ],
+  "gaps": [
+    "Distributed systems experience is not visible in this sample."
+  ],
+  "resume_improvements": [
+    "Add truthful details about testing, deployment, scale, and individual ownership where applicable."
+  ],
+  "clarifying_questions": [
+    "Was the API deployed or monitored in production?"
+  ],
+  "limitations": [
+    "Fictional example; not a real candidate assessment.",
+    "Qualitative label is not a hiring recommendation."
+  ]
+}

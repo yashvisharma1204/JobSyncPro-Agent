@@ -1,0 +1,120 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JobSyncPro-Agent Evaluation Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role_title",
+    "overall_assessment",
+    "criteria",
+    "dimension_assessments",
+    "strengths",
+    "gaps",
+    "resume_improvements",
+    "clarifying_questions",
+    "limitations"
+  ],
+  "properties": {
+    "role_title": {
+      "type": "string"
+    },
+    "overall_assessment": {
+      "type": "object",
+      "required": ["label", "rationale"],
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "strong_alignment",
+            "moderate_alignment",
+            "limited_alignment",
+            "insufficient_information"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        }
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "criterion",
+          "category",
+          "priority",
+          "evidence_status",
+          "evidence",
+          "notes"
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "criterion": {"type": "string"},
+          "category": {"type": "string"},
+          "priority": {
+            "type": "string",
+            "enum": ["required", "preferred", "contextual"]
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "strong",
+              "partial",
+              "keyword_only",
+              "not_found",
+              "unclear"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["source", "excerpt", "relevance"],
+              "properties": {
+                "source": {"type": "string"},
+                "excerpt": {"type": "string"},
+                "relevance": {"type": "string"}
+              }
+            }
+          },
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "dimension_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["dimension", "assessment", "rationale"],
+        "properties": {
+          "dimension": {"type": "string"},
+          "assessment": {"type": "string"},
+          "rationale": {"type": "string"}
+        }
+      }
+    },
+    "strengths": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "gaps": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "resume_improvements": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "clarifying_questions": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "limitations": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}
