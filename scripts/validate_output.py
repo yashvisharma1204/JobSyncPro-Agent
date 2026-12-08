@@ -1,142 +1,74 @@
-
-"""Validate the report's required structure using only the standard library."""
+"""Validate an evaluation report against the canonical JSON Schema."""
 
 import argparse
 import json
 from pathlib import Path
 
-
-LABELS = {
-    "strong_alignment",
-    "moderate_alignment",
-    "limited_alignment",
-    "insufficient_information"
-}
-
-STATUSES = {
-    "strong",
-    "partial",
-    "keyword_only",
-    "not_found",
-    "unclear"
-}
-
-REQUIRED = {
-    "role_title",
-    "overall_assessment",
-    "criteria",
-    "dimension_assessments",
-    "strengths",
-    "gaps",
-    "resume_improvements",
-    "clarifying_questions",
-    "limitations"
-}
+from jsonschema import Draft202012Validator
+from jsonschema.exceptions import SchemaError
 
 
-def validate_report(data):
-    errors = []
-
-    if not isinstance(data, dict):
-        return ["Report must be a JSON object."]
-
-    for key in sorted(REQUIRED - data.keys()):
-        errors.append(f"Missing field: {key}")
-
-    assessment = data.get("overall_assessment")
-
-    if not isinstance(assessment, dict):
-        errors.append(
-            "overall_assessment must be an object."
-        )
-    else:
-        if assessment.get("label") not in LABELS:
-            errors.append(
-                "Invalid overall_assessment.label."
-            )
-
-        if not isinstance(
-            assessment.get("rationale"), str
-        ) or not assessment["rationale"].strip():
-            errors.append(
-                "overall_assessment.rationale must be non-empty."
-            )
-
-    criteria = data.get("criteria")
-
-    if not isinstance(criteria, list):
-        errors.append("criteria must be an array.")
-    else:
-        for i, item in enumerate(criteria):
-
-            if not isinstance(item, dict):
-                errors.append(
-                    f"criteria[{i}] must be an object."
-                )
-                continue
-
-            for key in (
-                "id",
-                "criterion",
-                "category",
-                "priority",
-                "evidence_status",
-                "evidence",
-                "notes"
-            ):
-                if key not in item:
-                    errors.append(
-                        f"criteria[{i}] missing {key}."
-                    )
-
-            if item.get("priority") not in {
-                "required", "preferred", "contextual"
-            }:
-                errors.append(
-                    f"criteria[{i}] has invalid priority."
-                )
-
-            if item.get("evidence_status") not in STATUSES:
-                errors.append(
-                    f"criteria[{i}] has invalid evidence_status."
-                )
-
-            if not isinstance(item.get("evidence"), list):
-                errors.append(
-                    f"criteria[{i}].evidence must be an array."
-                )
-
-    for key in (
-        "dimension_assessments",
-        "strengths",
-        "gaps",
-        "resume_improvements",
-        "clarifying_questions",
-        "limitations"
-    ):
-        if not isinstance(data.get(key), list):
-            errors.append(f"{key} must be an array.")
-
-    return errors
+DEFAULT_SCHEMA = (
+    Path(__file__).resolve().parents[1]
+    / "references"
+    / "output_schema.json"
+)
 
 
-if __name__ == "__main__":
+def validate_report(data, schema_path=DEFAULT_SCHEMA):
+    """Return human-readable validation errors; an empty list means valid."""
+    schema_path = Path(schema_path)
+
+    try:
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [f"Could not load JSON schema: {exc}"]
+
+    try:
+        Draft202012Validator.check_schema(schema)
+    except SchemaError as exc:
+        return [f"The report schema itself is invalid: {exc.message}"]
+
+    validator = Draft202012Validator(schema)
+    errors = sorted(
+        validator.iter_errors(data),
+        key=lambda error: (
+            list(map(str, error.absolute_path)),
+            error.message,
+        ),
+    )
+
+    messages = []
+    for error in errors:
+        location = ".".join(map(str, error.absolute_path)) or "$"
+        messages.append(f"{location}: {error.message}")
+
+    return messages
+
+
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("file")
-
+    parser.add_argument("file", help="Path to a JSON evaluation report")
+    parser.add_argument(
+        "--schema",
+        default=str(DEFAULT_SCHEMA),
+        help="Path to the JSON Schema (defaults to references/output_schema.json)",
+    )
     args = parser.parse_args()
 
     try:
-        report = json.loads(
-            Path(args.file).read_text(encoding="utf-8")
-        )
+        report = json.loads(Path(args.file).read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         parser.error(str(exc))
 
-    problems = validate_report(report)
-
-    if problems:
-        print("\n".join("- " + p for p in problems))
+    errors = validate_report(report, args.schema)
+    if errors:
+        print("Report validation failed:")
+        print("\n".join(f"- {error}" for error in errors))
         raise SystemExit(1)
 
-    print("Report structure is valid.")
+    print("Report is valid.")
+
+
+if __name__ == "__main__":
+    main()
